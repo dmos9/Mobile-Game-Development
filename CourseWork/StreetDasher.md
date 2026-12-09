@@ -10,11 +10,11 @@
 
 ## 1. Game Concept
 
-Street Dasher is a 2D endless runner set in a futuristic city filled with neon lights, obstacles and collectibles. The player controls a character running through the city, avoiding obstacles and collecting coins to achieve the highest possible score.
+Street Dasher is a 2D top-down endless runner inspired by games such as Subway Surfers. The player controls a character navigating through three lanes while avoiding incoming obstacles to achieve the highest possible score.
 
-The character runs automatically, allowing the player to focus on movement and reactions. As the game progresses, the running speed increases, making it more challenging to avoid obstacles and collect rewards.
+The character remains near the bottom of the screen while obstacles move towards them, creating the illusion of continuous forward movement. Players can swipe left or right to switch between lanes and avoid collisions. As the game progresses, obstacles appear more frequently and move faster, gradually increasing the difficulty.
 
-The main objective is to survive for as long as possible, collect coins and beat the player's previous high score. The game will feature a main menu, gameplay screen, pause menu and game-over screen with an option to restart.
+The main objective is to survive for as long as possible and beat the player's previous high score. The game includes a main menu, survival-based scoring, a pause and resume system, and a game-over screen displaying the player's final score and saved high score. Players can restart and attempt to achieve a new personal best.
 
 ## 2. Target Audience
 
@@ -209,6 +209,123 @@ The objectives for Street Dasher are to:
 
 ## 13. Assets, References and AI Use
 
-Visual and audio assets will be created by me or sourced from appropriately licensed resources. Any external assets used will be recorded with their source and licence information.
+Visual and audio assets will be sourced from appropriately licensed resources. Any external assets used will be recorded with their source and licence information.
 
 AI tools may be used to support learning, investigate technical problems and assist with debugging. Any AI assistance will be declared in accordance with the module's assessment requirements. The design decisions, implementation, testing and evaluation will remain my own work.
+
+## 14. Design Development and Changes
+
+During development, Street Dasher was refined into a top-down three-lane endless runner inspired by the lane-switching mechanics of Subway Surfers. The original design included jumping and coin collection, but I decided to focus on horizontal lane switching and obstacle avoidance because jumping was less practical from a top-down perspective.
+
+The player remains near the bottom of the screen while obstacles move towards them, creating the illusion of continuous forward movement.
+
+For future development, I plan to introduce collectible diamonds that players can earn during gameplay and save between runs. These diamonds could be spent in an in-game shop to purchase abilities for future attempts, such as a shield that protects against one collision, temporary slow motion or a diamond magnet.
+
+This system would introduce a progression mechanic, rewarding players for repeated attempts and giving them additional goals beyond achieving a higher score.
+#### Start a run
+^
+#### Dodge obstacles and collect diamonds
+^
+#### Game Over — Save diamonds and score
+^
+#### Visit the shop and purchase abilities
+^
+#### Start another run with your purchased ability
+
+## 15. Implemented Gameplay Features
+
+The current version of Street Dasher includes several gameplay systems developed using Unity and C#.
+
+- Three-Lane Movement: The player can move between three lanes using keyboard controls in the Unity Editor. Swipe controls have also been implemented for mobile devices.
+
+- Obstacle Spawning: Obstacles spawn randomly across the three lanes and move towards the player, creating the illusion of continuous running.
+
+- Progressive Difficulty: As the player survives longer, obstacles become faster and spawn more frequently, gradually increasing the challenge.
+
+- Collision Detection: Colliding with an obstacle triggers the game-over state and ends the current run.
+
+- Scoring System: The player's score increases based on how long they survive.
+
+- High-Score Saving: Unity's PlayerPrefs system saves the highest score, allowing players to compete against their previous records.
+
+- Game Menus: The game includes a main menu, pause menu and game-over screen, allowing players to start, pause, resume and restart.
+
+- Mobile Controls: Left and right swipe detection has been implemented, although physical Android testing is still required.
+
+These systems form the core gameplay loop of Street Dasher, providing a playable endless-runner experience. Further development will focus on mobile-specific features, testing and the proposed diamond collection and upgrade system.
+
+## 16. Development Environment and Setup
+
+Street Dasher has been developed using Unity 6 (6000.0.58f2) and C#, targeting Android smartphones in portrait orientation. GitHub and GitHub Desktop have been used for version control and managing development across different branches.
+
+The project uses Unity's 2D physics system for collision detection, TextMeshPro and Unity Canvas for the user interface, and PlayerPrefs for saving the player's highest score.
+
+The main gameplay systems are organised into separate C# scripts, including PlayerMovement, ObstacleSpawner, ObstacleMovement, PlayerCollision, GameManager and ScoreManager. This helps keep the different game systems organised and easier to maintain.
+
+Detailed project setup, build and installation instructions can be found in the separate README.md file in the GitHub repository.
+
+## 17. Development Testing and Evidence
+
+Throughout the development of Street Dasher, I have tested the main gameplay systems in the Unity Editor to ensure they function correctly.
+
+### 17.1 Gameplay Testing
+
+| Feature | Test Result |
+|---|---|
+| Player Movement | Three-lane movement works correctly. |
+| Obstacle Spawning | Obstacles spawn randomly and move towards the player. |
+| Collision Detection | Collisions trigger the Game Over screen. |
+| Scoring and Difficulty | Score increases and obstacles become progressively harder. |
+| Game Menus | Play, Pause, Resume and Restart work correctly. |
+| High-Score Saving | Highest score is saved and displayed using PlayerPrefs. |
+
+### 17.2 Issues Identified and Fixed
+
+During development, I encountered two main issues:
+
+- **Collision Detection:** Obstacles initially passed through the player without triggering Game Over. I checked the colliders and used Debug.Log to identify and resolve the issue.
+- **High-Score Error:** A NullReferenceException occurred in GameManager. After checking and correcting the Inspector references, high-score saving and displaying worked correctly.
+
+### 17.3 Mobile Testing
+
+Android swipe controls have been implemented, but physical-device testing has not yet been completed. Further testing is required for touchscreen controls, vibration feedback, interface scaling and application pause/resume behaviour.
+
+### 17.4 Evaluation
+
+Testing has confirmed that the main gameplay systems work in the Unity Editor. Further mobile testing is needed to verify the game's performance and usability on Android devices.
+
+## 18. Current Limitations and Future Improvements
+
+Although Street Dasher has a functional gameplay loop, some features still require further development and testing.
+
+### 18.1 Current Limitations
+
+Mobile Testing: Swipe controls have been implemented but have not yet been tested on a physical Android device.
+
+Mobile Features: Vibration feedback and application pause/resume behaviour still require implementation or testing.
+
+UI Scaling: The interface needs testing across different mobile screen sizes.
+
+Gameplay Variety: The game currently focuses on avoiding obstacles and achieving a high score.
+
+### 18.2 Visual Improvements
+
+To improve the game's presentation, I added AI-generated graffiti-style artwork inspired by Bomb Rush Cyberfunk. This artwork was imported into Unity and used as a menu background to give Street Dasher a more colourful urban aesthetic.
+
+### 18.3 Planned Features
+
+For future development, I plan to introduce:
+
+- Diamond Collectibles: Players can collect diamonds during gameplay.
+
+- In-Game Shop: Diamonds can be saved and spent on abilities.
+
+- Shield Power-Up: Protects the player from one collision.
+
+- Slow-Motion Ability: Temporarily slows down incoming obstacles.
+
+ - Additional Polish: Improved animations, sound effects and gameplay balancing.
+
+18.4 Development Priorities
+
+My main priority is completing Android testing and ensuring that the existing gameplay systems work reliably on mobile devices. Additional features such as diamonds and power-ups will be considered after the core mobile functionality has been verified.
