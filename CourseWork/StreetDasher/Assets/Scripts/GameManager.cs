@@ -105,10 +105,37 @@ public class GameManager : MonoBehaviour
 
     public void RestartGame()
     {
+        // Reset the game state and reload the current scene
         Time.timeScale = 1f;
 
         SceneManager.LoadScene(
             SceneManager.GetActiveScene().buildIndex
         );
+    }
+    private void OnApplicationPause(bool pauseStatus) 
+    {
+        // Pause the game when the application loses focus (e.g., when minimized or switched to another app)
+        if (pauseStatus) 
+        {
+            PauseOnFocusLoss();
+        }
+    }
+
+    private void OnApplicationFocus(bool hasFocus)
+    {
+        
+        if (!hasFocus)
+        {
+            PauseOnFocusLoss();
+        }
+    }
+
+    private void PauseOnFocusLoss()
+    {
+        // Only pause during active gameplay
+        if (isPlaying && !isPaused && !isGameOver)
+        {
+            PauseGame();
+        }
     }
 }
