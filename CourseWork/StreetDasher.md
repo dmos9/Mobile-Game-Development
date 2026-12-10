@@ -329,3 +329,67 @@ For future development, I plan to introduce:
 18.4 Development Priorities
 
 My main priority is completing Android testing and ensuring that the existing gameplay systems work reliably on mobile devices. Additional features such as diamonds and power-ups will be considered after the core mobile functionality has been verified.
+
+## 19. GitHub Development Evidence
+
+GitHub and GitHub Desktop have been used throughout the development of Street Dasher to manage version control and track progress.
+
+I have made regular commits across multiple development dates and used feature branches, including `feature/mobile-controls` and `feature/obstacle-system`, to organise different gameplay systems.
+
+GitHub Issues and pull requests have been used to track tasks, manage changes and document completed features.
+
+More recent development has focused on implementing vibration feedback, application pause handling and improving the game's user interface.
+
+These practices have helped me organise the development process and maintain a record of the project's progress.
+
+## 20. Assets, References and AI Assistance
+
+Street Dasher has been developed using Unity 6 and C#, with Unity's built-in 2D physics and UI systems.
+
+### AI-Generated Artwork
+
+I used OpenAI's ChatGPT image generation to create graffiti-style artwork inspired by the visual aesthetic of Bomb Rush Cyberfunk.
+
+The artwork was used as a background for the game's menus to improve its visual presentation and establish a more consistent urban theme.
+
+### AI Assistance
+
+ChatGPT was also used to support learning, troubleshoot C# scripts, understand Unity functionality and help organise development documentation.
+
+AI assistance supported the development process, while the game design, integration, testing and project decisions remained my responsibility.
+
+### Asset Acknowledgements
+
+- **AI-generated menu background:** ChatGPT image generation, OpenAI.
+- **Game engine:** Unity 6, Unity Technologies.
+- **Interface text:** TextMeshPro, Unity Technologies.
+
+Any additional external assets, music, tutorials or adapted code used in the project will be listed with their sources and applicable licences.
+
+## 21. Milestone 3 Release Candidate
+
+Street Dasher has been prepared as an Android development build for Milestone 3 using Unity 6 (6000.0.58f2).
+
+The game includes three-lane movement, obstacle avoidance, increasing difficulty, scoring, collision detection, high-score persistence and functional game menus.
+
+Additional development has included Android vibration feedback, application focus handling and graffiti-style UI backgrounds.
+
+### Android Build
+
+- **Platform:** Android
+- **Orientation:** Portrait
+- **Build Type:** Development APK
+- **Build File:** `StreetDasher_M3_Development.apk`
+- **Build Result:** Successful
+
+### Remaining Testing
+
+The APK has been generated successfully but has not yet been tested on a physical Android device.
+
+Touchscreen controls, vibration feedback, application pause behaviour and overall mobile playability still require verification.
+
+### Release Information
+
+The release candidate will be uploaded to GitHub with a version tag and documented known limitations.
+
+Further testing and improvements will be carried out before the final submission in January 2027.
