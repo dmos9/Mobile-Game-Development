@@ -12,7 +12,14 @@ public class PlayerCollision : MonoBehaviour
         if (other.CompareTag("Obstacle"))
         {
             hasCrashed = true;
+            TriggerVibration();
             GameManager.Instance.GameOver();
         }
+    }
+    private void TriggerVibration()
+    {
+#if UNITY_ANDROID && !UNITY_EDITOR
+    Handheld.Vibrate();
+#endif
     }
 }
