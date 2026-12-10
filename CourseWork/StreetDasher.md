@@ -286,50 +286,51 @@ During development, I encountered two main issues:
 - **Collision Detection:** Obstacles initially passed through the player without triggering Game Over. I checked the colliders and used Debug.Log to identify and resolve the issue.
 - **High-Score Error:** A NullReferenceException occurred in GameManager. After checking and correcting the Inspector references, high-score saving and displaying worked correctly.
 
-### 17.3 Mobile Testing
+### 17.3 Physical Android Testing
 
-Android swipe controls have been implemented, but physical-device testing has not yet been completed. Further testing is required for touchscreen controls, vibration feedback, interface scaling and application pause/resume behaviour.
+Street Dasher was installed and tested on a physical Android device using the Milestone 3 development APK.
+
+Testing confirmed that the game launches correctly in portrait orientation, touchscreen swipes change lanes, obstacles and collision detection work, and the interface displays correctly.
+
+The vibration feedback, pause/resume functionality, automatic application pausing and persistent high-score system also worked successfully.
+
+All nine planned device test cases passed, with no defects identified during these tests.
+
+**Device Model:** [Pixel 10]
+
+**Android Version:** [Android Version 16]
+
+**Build Tested:** v1.0-rc1 — StreetDasher_M3_Development.apk
+
 
 ### 17.4 Evaluation
 
-Testing has confirmed that the main gameplay systems work in the Unity Editor. Further mobile testing is needed to verify the game's performance and usability on Android devices.
+Testing has confirmed that the main gameplay systems work in the Unity Editor.
 
 ## 18. Current Limitations and Future Improvements
 
-Although Street Dasher has a functional gameplay loop, some features still require further development and testing.
+Although Street Dasher is playable on Android, there are still improvements I would like to make before the final submission.
 
 ### 18.1 Current Limitations
 
-Mobile Testing: Swipe controls have been implemented but have not yet been tested on a physical Android device.
+The game's core mechanics are functional, but the visual presentation is still basic. The player is currently represented by a simple triangle, while obstacles use coloured squares. These placeholder shapes allow the gameplay to function but do not fully represent the intended urban theme.
 
-Mobile Features: Vibration feedback and application pause/resume behaviour still require implementation or testing.
+### 18.2 Planned Visual Improvements
 
-UI Scaling: The interface needs testing across different mobile screen sizes.
+- **Player Sprite:** Replace the triangle with a properly designed character sprite.
+- **Running Animation:** Add animations to make the character appear to run continuously during gameplay.
+- **Obstacle Sprites:** Replace the coloured squares with actual obstacles, such as traffic barriers, bins or other street objects.
+- **Environmental Polish:** Improve the road and surrounding environment to match the graffiti-style menu artwork.
+- **UI Improvements:** Further polish the buttons, fonts and menu transitions.
+- **Visual Feedback:** Add effects for collisions and other gameplay interactions.
 
-Gameplay Variety: The game currently focuses on avoiding obstacles and achieving a high score.
+### 18.3 Future Gameplay Features
 
-### 18.2 Visual Improvements
+I would also like to introduce collectible diamonds that players can save and spend in an in-game shop. Potential upgrades include a one-use shield and a temporary slow-motion ability.
 
-To improve the game's presentation, I added AI-generated graffiti-style artwork inspired by Bomb Rush Cyberfunk. This artwork was imported into Unity and used as a menu background to give Street Dasher a more colourful urban aesthetic.
+### 18.4 Development Priorities
 
-### 18.3 Planned Features
-
-For future development, I plan to introduce:
-
-- Diamond Collectibles: Players can collect diamonds during gameplay.
-
-- In-Game Shop: Diamonds can be saved and spent on abilities.
-
-- Shield Power-Up: Protects the player from one collision.
-
-- Slow-Motion Ability: Temporarily slows down incoming obstacles.
-
- - Additional Polish: Improved animations, sound effects and gameplay balancing.
-
-18.4 Development Priorities
-
-My main priority is completing Android testing and ensuring that the existing gameplay systems work reliably on mobile devices. Additional features such as diamonds and power-ups will be considered after the core mobile functionality has been verified.
-
+My main priority before the final submission is replacing placeholder artwork, implementing character animations and improving the overall presentation of Street Dasher. Once these improvements are complete, I will focus on additional gameplay features and further testing to ensure the game remains stable.
 ## 19. GitHub Development Evidence
 
 GitHub and GitHub Desktop have been used throughout the development of Street Dasher to manage version control and track progress.
